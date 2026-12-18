@@ -1,0 +1,17 @@
+{
+  "name": "fnb-google-maps-tripadvisor-rep",
+  "displayName": "Quản trị đánh giá Google Maps, TripAdvisor và phản hồi review tiêu cực",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/fnb-google-maps-tripadvisor-rep",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Quản trị đánh giá Google Maps, TripAdvisor và phản hồi review tiêu cực - hệ thống quản trị danh tiếng trực tuyến (ORM - Online Reputation Management) cho nhà | AI Skill F&B & Lưu trú",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill fnb-google-maps-tripadvisor-rep cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho fnb-google-maps-tripadvisor-rep"
+  ]
+}
